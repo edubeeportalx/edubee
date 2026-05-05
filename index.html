@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EduBee Portal</title>
+  <meta name="description" content="EduBee - Learning resources and classroom tools">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#ffcc00}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#e6eef6;line-height:1.5}
+    .container{max-width:1100px;margin:32px auto;padding:0 20px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#ffd54a,#ff8a00);display:flex;align-items:center;justify-content:center;color:#0b1220;font-weight:700}
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,.6)}
+    h1{margin:0 0 8px 0;font-size:28px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:#0b1220;padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .feature{background:linear-gradient(180deg,rgba(255,204,0,0.06),transparent);padding:12px;border-radius:10px}
+    footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:1fr 1fr}.container{margin:20px auto}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">EB</div>
+        <div>
+          <div style="font-weight:800">EduBee</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Learning made simple</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Welcome to EduBee</h1>
+          <p class="lead">A modern portal for learners and educators — host courses, track progress, and collaborate in the classroom.</p>
+          <a class="cta" href="#courses">Get Started</a>
+
+          <div class="features" style="margin-top:18px">
+            <div class="feature">
+              <strong>Organize</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Create courses, modules, and assignments.</div>
+            </div>
+            <div class="feature">
+              <strong>Engage</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Interactive lessons and quizzes.</div>
+            </div>
+            <div class="feature">
+              <strong>Track</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Student progress dashboards and reports.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Quick Start</h3>
+          <ol style="color:var(--muted);padding-left:18px">
+            <li>Create a course</li>
+            <li>Invite students</li>
+            <li>Publish lessons</li>
+          </ol>
+          <div style="margin-top:12px;text-align:center">
+            <a href="#contact" style="color:var(--muted);text-decoration:underline">Need help?</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="courses" style="margin-top:26px">
+      <h2 style="margin:0 0 10px 0">Featured Courses</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px">
+        <div class="card">
+          <strong>Intro to Web</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">HTML, CSS & JavaScript basics for beginners.</div>
+        </div>
+        <div class="card">
+          <strong>Data Basics</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">Understanding data and analytics.</div>
+        </div>
+        <div class="card">
+          <strong>Teacher Toolkit</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">Tools and templates for classroom success.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:26px">
+      <h2 style="margin:0 0 10px 0">Contact</h2>
+      <div class="card" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <div style="flex:1;color:var(--muted)">Questions or feedback? Email <a href="mailto:hello@edubee.example" style="color:var(--accent);text-decoration:none">hello@edubee.example</a></div>
+        <div>
+          <a class="cta" href="#">Join EduBee</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2025 EduBee. Built with care.
+    </footer>
+  </div>
+</body>
+</html>
