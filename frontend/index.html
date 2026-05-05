@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUBEE PORTAL - Premium Study Materials</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="Logo">
+                <span>EDU<b>BEE</b></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="pages/courses.html" class="nav-link">Courses</a></li>
+                <li><a href="pages/subject-materials.html" class="nav-link">Subjects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Learn with Confidence<br><span>Structured materials, proven results</span></h1>
+            <p>A calm, modern learning hub for engineering students. Access curated notes, simple navigation and a clean study workflow.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('courses').scrollIntoView({behavior: 'smooth'})">Explore Courses</button>
+        </div>
+        <div class="hero-graphic">
+            <div class="hero-frame"></div>
+            <img src="img/logo.png" alt="Edubee Logo Graphic">
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Why Students Choose Us</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">📘</div>
+                <h3>Clear Notes</h3>
+                <p>Lesson-ready PDF summaries arranged by topic, chapter and exam relevance.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>Smart Revision</h3>
+                <p>Study materials designed for review, practice and fast recall.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🎯</div>
+                <h3>Exam Focused</h3>
+                <p>Essential content with examples, formulas and concept checks for top performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="modules" id="courses">
+        <h2>Course Library</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">🏗️</div>
+                <h3>Civil Engineering</h3>
+                <p>Structured PDFs for the six Civil subjects in this portal.</p>
+                <a href="pages/civil-materials.html" class="btn btn-primary">View Civil Materials</a>
+            </div>
+            <div class="card">
+                <div class="icon">📚</div>
+                <h3>Civil Subjects</h3>
+                <p>Browse all available Civil subjects and their study notes.</p>
+                <a href="pages/subject-materials.html" class="btn btn-secondary">View Subjects</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" id="faq-container">
+            <!-- FAQ items will be populated here by JavaScript -->
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Start Your Study Plan</h2>
+        <p>Explore courses, open subject notes, and build a better exam prep routine.</p>
+        <a href="pages/courses.html" class="btn btn-primary">Start Learning</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Edubee</h4>
+                <p>EDUBEE PORTAL provides premium, high-yield study materials engineered for optimal GATE preparation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/courses.html">Courses</a></li>
+                    <li><a href="pages/subject-materials.html">Subjects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>edubeeportal@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EDUBEE PORTAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/qa-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

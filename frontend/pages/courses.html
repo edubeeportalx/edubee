@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUBEE PORTAL - Courses</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/courses.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.png" alt="Logo">
+                <span>EDU<b>BEE</b></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link active">Courses</a></li>
+                <li><a href="subject-materials.html" class="nav-link">Subjects</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Browse Our Courses</h1>
+        <p>Select your engineering branch to view available study materials</p>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="branches-section">
+        <div class="container">
+            <div class="branches-grid">
+                <!-- Civil Engineering -->
+                <div class="branch-card" onclick="navigateToBranch('civil')">
+                    <div class="branch-icon">🏗️</div>
+                    <h3>Civil Engineering</h3>
+                    <p>Structural Analysis, Geotechnical, Transportation & more</p>
+                    <button class="btn btn-primary">View Materials</button>
+                </div>
+                <!-- Coming Soon Placeholder -->
+                <div class="branch-card branch-card--coming-soon">
+                    <div class="branch-icon">⏳</div>
+                    <h3>Other Branches</h3>
+                    <p>More engineering branches are coming soon. Stay tuned for future updates.</p>
+                    <button class="btn btn-secondary" disabled>Coming Soon</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>EDUBEE PORTAL provides premium study materials for exam preparation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="subject-materials.html">Subjects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: edubeeportal@gmail.com</p>
+                <p>Phone: +91-8329304732</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EDUBEE PORTAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/courseData.js"></script>
+    <script src="../js/courses.js"></script>
+</body>
+</html>

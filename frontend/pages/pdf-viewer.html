@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUBEE PORTAL - PDF Viewer</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pdf-viewer.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.png" alt="Logo">
+                <span>EDU<b>BEE</b></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link active">Courses</a></li>
+                <li><a href="subject-materials.html" class="nav-link">Subjects</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="viewer-page">
+        <section class="viewer-header">
+            <div>
+                <p class="eyebrow">PDF Study Reader</p>
+                <h1>Focused Reading for Course Notes</h1>
+                <p class="subtitle">A minimal viewer experience designed for fast review of engineering material.</p>
+            </div>
+            <div class="viewer-meta">
+                <span class="meta-pill">Civil Engineering</span>
+                <span class="meta-pill">Soil Mechanics</span>
+                <span class="meta-pill">Quick review mode</span>
+            </div>
+        </section>
+
+        <section class="viewer-card">
+            <div class="pdf-toolbar">
+                <div class="pdf-zoom-controls">
+                    <button class="toolbar-btn" id="zoom-out" onclick="zoomOut()" title="Zoom Out">−</button>
+                    <span id="zoom-percent">100%</span>
+                    <button class="toolbar-btn" id="zoom-in" onclick="zoomIn()" title="Zoom In">+</button>
+                </div>
+
+                <div class="pdf-navigation">
+                    <button class="toolbar-btn" id="prev-page" onclick="prevPage()" title="Previous Page">❮</button>
+                    <label class="page-input">
+                        <input type="number" id="page-num" min="1" value="1" onchange="goToPage()">
+                        <span id="page-count"> / 1</span>
+                    </label>
+                    <button class="toolbar-btn" id="next-page" onclick="nextPage()" title="Next Page">❯</button>
+                </div>
+            </div>
+
+            <div class="pdf-canvas-wrapper">
+                <canvas id="pdf-canvas"></canvas>
+            </div>
+
+            <div id="loading-spinner" class="loading-spinner" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading PDF...</p>
+            </div>
+        </section>
+
+        <section class="viewer-note">
+            <p>Use the navigation buttons to flip pages and the zoom controls to adjust readability. This layout keeps the interface calm and distraction-free.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 EDUBEE PORTAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    </script>
+    <script src="../js/courseData.js"></script>
+    <script src="../js/pdf-viewer.js"></script>
+</body>
+</html>

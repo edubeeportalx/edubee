@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUBEE PORTAL - Civil Materials</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.png" alt="Logo">
+                <span>EDU<b>BEE</b></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="subject-materials.html" class="nav-link">Subjects</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <a href="courses.html" class="back-link">← Back to Courses</a>
+        <h1>Civil Engineering Materials</h1>
+        <p>Comprehensive study materials for Civil GATE exam</p>
+    </section>
+
+    <!-- Main Content -->
+    <section class="civil-materials">
+        <div class="container">
+            <div class="materials-layout">
+                <!-- Sidebar with Materials List -->
+                <aside class="materials-sidebar">
+                    <div class="sidebar-header">
+                        <h3>📚 Study Materials</h3>
+                    </div>
+                    <div class="subjects-list" id="subjects-list">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <main class="materials-main">
+                    <!-- PDF Viewer -->
+                    <div class="pdf-viewer-section">
+                        <div class="viewer-header">
+                            <div>
+                                <h2 id="current-pdf-title">Select a material to view</h2>
+                                <p id="current-pdf-subject" class="subject-label"></p>
+                            </div>
+                            <div class="viewer-controls">
+                                <button id="prev-pdf-btn" class="btn btn-secondary" onclick="previousPDF()" title="Previous PDF">← Previous</button>
+                                <button id="next-pdf-btn" class="btn btn-secondary" onclick="nextPDF()" title="Next PDF">Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- PDF Viewer Container -->
+                        <div class="pdf-container">
+                            <div id="pdf-viewer" class="pdf-viewer">
+                                <div class="placeholder">
+                                    <p>📄 Select a material from the list to view</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PDF Controls -->
+                        <div class="pdf-controls">
+                            <button id="zoom-out-btn" class="btn btn-secondary" onclick="zoomOut()" title="Zoom Out">🔍−</button>
+                            <span id="zoom-level">100%</span>
+                            <button id="zoom-in-btn" class="btn btn-secondary" onclick="zoomIn()" title="Zoom In">🔍+</button>
+                            <span id="page-info"></span>
+                            <a id="download-btn" class="btn btn-secondary" onclick="downloadPDF()" title="Download PDF">⬇ Download</a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>EDUBEE PORTAL provides premium study materials for exam preparation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="subject-materials.html">Subjects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: edubeeportal@gmail.com</p>
+                <p>Phone: +91-8329304732</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EDUBEE PORTAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- PDF.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        // Set the worker path for PDF.js
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    </script>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/civil-materials.js"></script>
+</body>
+</html>

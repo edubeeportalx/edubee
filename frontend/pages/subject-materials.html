@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUBEE PORTAL - Subject Materials</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/subject-materials.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.png" alt="Logo">
+                <span>EDU<b>BEE</b></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="subject-materials.html" class="nav-link active">Subjects</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / 
+                <a href="courses.html">Courses</a> / 
+                <span id="breadcrumb-branch"></span> / 
+                <span id="breadcrumb-subject"></span>
+            </div>
+            <h1 id="subject-title"></h1>
+            <p id="subject-description"></p>
+        </div>
+    </section>
+
+    <!-- PDFs List -->
+    <section class="materials-section">
+        <div class="container">
+            <div id="pdfs-container" class="pdfs-grid">
+                <!-- PDFs will be populated here -->
+            </div>
+            <div id="no-results" class="no-results" style="display: none;">
+                <p>📚 No PDFs found for this search</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Subjects -->
+    <section class="related-subjects-section">
+        <div class="container">
+            <h2>👉 Explore Other Subjects</h2>
+            <div id="related-subjects" class="related-subjects-grid">
+                <!-- Related subjects will be populated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>EDUBEE PORTAL provides premium study materials for exam preparation with comprehensive notes and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="subject-materials.html">Subjects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@edubeeportal.com</p>
+                <p>Phone: +91-9876543210</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EDUBEE PORTAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/courseData.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/subject-materials.js"></script>
+    <script src="../js/civil-materials.js"></script>
+</body>
+</html>
